@@ -2,7 +2,7 @@
   "descriptionHash": "279268CBABBA497815B1037C20E0EAB45A9970246B08B025794309CD3BFEBD268F0EEDAEEDE1669EF2A9EE99B639D70EAD336D1987256538F429D78BDBD2C292",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "DatabentoOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Databento.OpenApiClient",
